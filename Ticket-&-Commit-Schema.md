@@ -33,4 +33,8 @@ Description inside ticket
 
 ## Remember:
 * Link the ticket to the label of your team or the story that the ticket is a part of.
+* Always assign yourself to your own created Issue ticket.
 * 1 ticket for every pull request
+
+### Appendix:
+Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
