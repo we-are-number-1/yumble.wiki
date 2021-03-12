@@ -1,8 +1,9 @@
-# What is a Issue/Ticket & Commit Schema and why do we do it?
-This is just a simple and efficient way to improve readability and review time in a large team. A clear and concise ticket & commit schema works towards helping the team make sense of the bigger picture faster as well as nub any misunderstandings about what anyone is doing at the root.
+# What is a Issue/Ticket & PR Schema and why do we do it?
+This is just a simple and efficient way to improve readability and review time in a large team. A clear and concise ticket & PR schema works towards helping the team make sense of the bigger picture faster as well as nub any misunderstandings about what anyone is doing at the root.
 
 ## What schema will our group be using?
 There are many different schemas and the process is always changing and improving. This is the schema that yumble will be using.
+The PR's will follow the same schema as the tickets to allow for easy linking between tickets and pull requests.
 
 ## Ticket starting keywords:
 * WIKI
@@ -39,7 +40,7 @@ Description inside ticket
 ## Remember:
 * Link the ticket to the label of your team or the story that the ticket is a part of.
 * Always assign yourself to your own created Issue ticket.
-* 1 ticket for every pull request
+* Every pull request must be linked to a ticket.
 
 ### Appendix:
 Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
