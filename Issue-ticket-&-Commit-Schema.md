@@ -1,4 +1,4 @@
-# What is a ticket & Commit Schema and why do we do it?
+# What is a Issue/Ticket & Commit Schema and why do we do it?
 This is just a simple and efficient way to improve readability and review time in a large team. A clear and concise ticket & commit schema works towards helping the team make sense of the bigger picture faster as well as nub any misunderstandings about what anyone is doing at the root.
 
 ## What schema will our group be using?
