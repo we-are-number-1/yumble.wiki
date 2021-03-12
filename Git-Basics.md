@@ -93,4 +93,3 @@ There are some basic commands you need to know:
 	* Use `git remote -v` to list all your remotes
 	* This will be covered more in the Fork-and-Pull section
 
-## Fork-and-Pull (and how it differs to just local/remote)
