@@ -16,6 +16,11 @@ There are many different schemas and the process is always changing and improvin
 * Modify
 
 ## Followed by:
+* Description of what you are Add/Delete/Modify/ ing
+## Followed by:
+* Location of where you are changing the repo.
+
+## Followed by:
 Description inside ticket
 ### Acceptance guideline for description:
 * Adequately describes the details of the modification to the repo.
