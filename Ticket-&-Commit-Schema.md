@@ -25,11 +25,11 @@ Description inside ticket
 ### Examples:
 #### Example 1
 [WIKI] Add Unit test tutorial 
-Dsc: Adding a unit test tutorial to the yumble wiki so that members of the yumble repo have a guideline to create unit tests for their own work. Improves readability, modifiability and scalability of the code.
+* Dsc: Adding a unit test tutorial to the yumble wiki so that members of the yumble repo have a guideline to create unit tests for their own work. Improves readability, modifiability and scalability of the code.
 
 #### Example 2
 [FEAT] Add a default button shape
-Dsc: Adding a default button shape to be used throughout the yumble app, specific conditions apply where the default button will be modified into another shape.
+* Dsc: Adding a default button shape to be used throughout the yumble app, specific conditions apply where the default button will be modified into another shape.
 
 ## Remember:
 * Link the ticket to the label of your team or the story that the ticket is a part of.
