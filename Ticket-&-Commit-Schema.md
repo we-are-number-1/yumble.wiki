@@ -1,0 +1,36 @@
+# What is a ticket & Commit Schema and why do we do it?
+This is just a simple and efficient way to improve readability and review time in a large team. A clear and concise ticket & commit schema works towards helping the team make sense of the bigger picture faster as well as nub any misunderstandings about what anyone is doing at the root.
+
+## What schema will our group be using?
+There are many different schemas and the process is always changing and improving. This is the schema that yumble will be using.
+
+## Ticket starting keywords:
+WIKI
+BUG
+FEAT - 
+TEST - any tests added to the pull request
+
+## Followed by:
+Add
+Delete
+Modify
+
+## Followed by:
+Description inside ticket
+### Acceptance guideline for description:
+Adequately describes the details of the modification to the repo.
+Further categorization if it helps with overall organization of the repo
+[Optional]: Why you made this pull request
+
+### Examples:
+#### Example 1
+[WIKI] Add Unit test tutorial 
+Dsc: Adding a unit test tutorial to the yumble wiki so that members of the yumble repo have a guideline to create unit tests for their own work. Improves readability, modifiability and scalability of the code.
+
+#### Example 2
+[FEAT] Add a default button shape
+Dsc: Adding a default button shape to be used throughout the yumble app, specific conditions apply where the default button will be modified into another shape.
+
+## Remember:
+Link the ticket to the label of your team or the story that the ticket is a part of.
+1 ticket for every pull request
