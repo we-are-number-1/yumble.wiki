@@ -1,4 +1,5 @@
-# Session api, all api relating to 1 session.
+# /Session 
+* all the api required for the user to experience one session.
 * refer to [API contract template](https://github.com/we-are-number-1/yumble/wiki/API-Contract-template) for help.
 
 Base url: http://yumble.com/session
