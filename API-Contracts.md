@@ -7,6 +7,6 @@ Base url: http://yumble.com/session
 ## Get createRoom
 | Method  | Path                            | Description                                                                     | Sample payload and response                             |
 |---------|---------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------|
-| GET     | /createRoom?groupCode={HX8192}  | Create roomId for others to join in database Note: * no security, global access | Sample 200 Response: ``` {    "roomId": "HX8192" } ```  |
+| GET     | /createRoom?groupCode={HX8192}  | Create roomId for others to join in database * Note: no security, global access | Sample 200 Response: ``` {    "roomId": "HX8192" } ```  |
 
 ## Add new template here
