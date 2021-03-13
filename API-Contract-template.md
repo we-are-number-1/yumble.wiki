@@ -6,4 +6,4 @@ An api contract is responsible for the planning an execution of an api endpoint.
 |---------|---------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------|
 | GET     | /createRoom?groupCode={HX8192}  | Create roomId for others to join in database Note: * no security, global access | Sample 200 Response: ``` {    "roomId": "HX8192" } ```  |
 
-Since github wiki is made with markdown, I suggest using this [Markdown table generator]:https://www.tablesgenerator.com/markdown_tables and adding the api contract to the page on the wiki listed API Contract's
+Since github wiki is made with markdown, I suggest using this [Markdown table generator](https://www.tablesgenerator.com/markdown_tables) and adding the api contract to the page on the wiki listed API Contract's
