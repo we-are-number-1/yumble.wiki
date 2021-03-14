@@ -9,4 +9,9 @@ Base url: http://yumble.com/session
 |---------|---------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
 | GET     | /createRoom?groupCode={HX8192}  | Create roomId for others to join in database<br>Note:<br>* no security, global access | Sample 200 Response:<br><br>```{```<br>     ```"roomId": "HX8192"```<br>```}```  |
 
+## Get joinRoom
+| Method  | Path                            | Description                                                                           | Sample payload and response                                                      |
+|---------|---------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| GET     | /joinRoom?groupCode={HX8192}  | Allow an user to join a room with roomId | Sample 200 Response:<br><br>```{```<br>     ```"userId": "24"```<br>```}```  |
+
 ## Add new template here
