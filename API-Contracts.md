@@ -12,6 +12,6 @@ Base url: http://yumble.com/session
 ## Get joinRoom
 | Method  | Path                            | Description                                                                           | Sample payload and response                                                      |
 |---------|---------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| GET     | /joinRoom?groupCode={HX8192}  | Allow an user to join a room with roomId | Sample 200 Response:<br><br>```{```<br>     ```"userId": "24"```<br>```}```  |
+| GET     | /joinRoom?groupCode={HX8192}  | Create an userId to join a room with its roomId | Sample 200 Response:<br><br>```{```<br>     ```"userId": "24"```<br>```}```  |
 
 ## Add new template here
