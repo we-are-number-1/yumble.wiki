@@ -14,4 +14,9 @@ Base url: http://yumble.com/session
 |---------|---------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
 | GET     | /joinRoom?groupCode={HX8192}  | Create an userId to join a room with its roomId | Sample 200 Response:<br><br>```{```<br>     ```"userId": "24"```<br>```}```  |
 
+## Get Results
+| Method  | Path                            | Description                                                                           | Sample payload and response                                                      |
+|---------|---------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| GET     | /Results?groupCode={HX8192}  | Show the final three restaurants in order of most votes to least, preferences, and who was in the lobby | Sample 200 Response:<br><br>```{```<br>     ```"First Choice": "KFC"```<br><br>     ```"Second Choice": "Pizza hut"```<br><br>     ```"Third Choice": "M"```<br>  ```}```  |
+
 ## Add new template here
