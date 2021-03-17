@@ -70,12 +70,12 @@ All issues must be labeled:
 ### NOTE: LABELS CANNOT BE CREATED WITHOUT AN APPROVED [REQUEST] ISSUE
 
 ### Appendix:
-Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
-WIKI: Any issues under this name indicate documentation work relating to the Yumble project & team. 
-BUG: Any issues involving the fixing of bugs. These issues **must** be linked to a bug report.
-FEAT: Any issues involving development of any approved feature relating to the Yumble project.
-REQUEST: Any Issues involving requesting a change to the repo.
-TEST: Any issues involving the testing of code related to the Yumble project.
-Add: Adding functionality to the repo   
+* Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
+* WIKI: Any issues under this name indicate documentation work relating to the Yumble project & team. 
+* BUG: Any issues involving the fixing of bugs. These issues **must** be linked to a bug report.
+* FEAT: Any issues involving development of any approved feature relating to the Yumble project.
+* REQUEST: Any Issues involving requesting a change to the repo.
+* TEST: Any issues involving the testing of code related to the Yumble project.
+* Add: Adding functionality to the repo   
 Delete: Deleting functionality from the repo
 Modify: Changing functionality to the repo.ing of code related to the Yumble project. 
