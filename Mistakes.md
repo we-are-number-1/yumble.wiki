@@ -1,5 +1,5 @@
 
-
+17/03 - Entire project. Upon research into the brief the Yumble team has realized that the vision of the project does not align with the overall SE 701 Assignment vision. The focus on speed of development does not match with the focus of "best-practice" development and thus much of the initial documentation has been missed. Alex Verkerk & Michael O'Connor have volunteered to take a lower responsibility towards code and a higher responsibility towards proper documentation and follow through towards the team as a whole. It is the intent of the Yumble team that this change will streamline production pipeline making workflow smoother and make future modifications & scalability easier to implement.
 
 
 
