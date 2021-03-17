@@ -63,7 +63,7 @@ Description inside ticket
     * Related Pull requests
 
 ## labeling Issues:
-All issues must be labeled:
+* All issues must be labeled:
     * By environment effected (frontend, backend, documentation)
     * By (setup environment, initial list of tasks, implementation)
     * Any further details. 
