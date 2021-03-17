@@ -24,6 +24,7 @@ The PR's will follow the same schema as the tickets to allow for easy linking be
 ## Followed by:
 Description inside ticket
 ### Acceptance guideline for description:
+* Any linked sub-issues
 * Adequately describes the details of the modification to the repo.
 * Further categorization if it helps with overall organization of the repo
 * [Optional]: Why you made this pull request
@@ -37,10 +38,18 @@ Description inside ticket
 [FEAT] Add a default button shape to frontend
 * Dsc: Adding a default button shape to be used throughout the yumble app, specific conditions apply where the default button will be modified into another shape.
 
-## Remember:
-* Link the ticket to the label of your team or the story that the ticket is a part of.
-* Always assign yourself to your own created Issue ticket.
-* Every pull request must be linked to a ticket.
+## Criteria for approval:
+* Follows Issue template as defined above
+* Assign yourself to the ticket.
+* Link the ticket to:
+    * Project board
+    * Related Labels
+    * Related team
+    * Related Pull requests
 
 ### Appendix:
 Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
+WIKI: Any issues under this name indicate documentation work relating to the Yumble project & team. 
+BUG: Any issues involving the fixing of bugs. These issues **must** be linked to a bug report.
+FEAT: Any issues involving development of any approved feature relating to the Yumble project.
+TEST: Any issues involving the testing of code related to the Yumble project. 
