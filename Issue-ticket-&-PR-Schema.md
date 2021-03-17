@@ -66,7 +66,7 @@ Description inside ticket
 * All issues must be labeled:
     * By environment effected (frontend, backend, documentation)
     * By (setup environment, initial list of tasks, implementation)
-    * Any further details. 
+    * For any further details please refer to these [label definitions](https://github.com/we-are-number-1/yumble/wiki/Label-Definitions)
 ### NOTE: LABELS CANNOT BE CREATED WITHOUT AN APPROVED [REQUEST] ISSUE
 
 ### Appendix:
