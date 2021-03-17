@@ -48,8 +48,8 @@ Description inside ticket
     * Related Pull requests
 
 ### Appendix:
-Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
-WIKI: Any issues under this name indicate documentation work relating to the Yumble project & team. 
-BUG: Any issues involving the fixing of bugs. These issues **must** be linked to a bug report.
-FEAT: Any issues involving development of any approved feature relating to the Yumble project.
-TEST: Any issues involving the testing of code related to the Yumble project. 
+* Ticket: A ticket is the same thing that github calls an Issue. Although Issue is a better abstraction than ticket.
+* WIKI: Any issues under this name indicate documentation work relating to the Yumble project & team. 
+* BUG: Any issues involving the fixing of bugs. These issues **must** be linked to a bug report.
+* FEAT: Any issues involving development of any approved feature relating to the Yumble project.
+* TEST: Any issues involving the testing of code related to the Yumble project. 
