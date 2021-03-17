@@ -77,5 +77,5 @@ All issues must be labeled:
 * REQUEST: Any Issues involving requesting a change to the repo.
 * TEST: Any issues involving the testing of code related to the Yumble project.
 * Add: Adding functionality to the repo   
-Delete: Deleting functionality from the repo
-Modify: Changing functionality to the repo.ing of code related to the Yumble project. 
+* Delete: Deleting functionality from the repo
+* Modify: Changing functionality to the repo 
