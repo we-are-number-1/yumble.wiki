@@ -4,6 +4,20 @@ Color-coded labels help you categorize and filter your issues (just like labels 
 ## Label definitions:
 *All issues on the Yumble project will have at least these 2 types of label.
 1. Environment label (labels that show what part of the codebase is affected by the issue)
+* These include:
+    * Backend
+    * Frontend
+    * Documentation 
+
 2. Timeline label (label that shows what part of the project (setup, initial list of tasks or implementation and wrap-up)
 Other than these labels there are a few to further distinguish functionality of the ticket.
-* API vs webSocket (to split between these two back end technologies)
+* These include:
+    * Setup
+    * Initial list of tasks
+    * Implementation
+    * Wrap up 
+
+3. For any additional labels please make a feature request for it.
+* Approved labels include:
+    * API
+    * webSocket 
