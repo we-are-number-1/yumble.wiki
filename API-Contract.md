@@ -64,10 +64,10 @@ Create a new Session and return the sessionId and the truncated sessionId
 
 ## GET /sessions/:id
 
-Get the session object with the provided id
+Get the session object with the provided truncated sessionId
 
 - **URL Params:**
-    - Required: id
+    - Required: id (truncated Id)
 - **Example Data Params:** None
 - **Headers:**
     - **Content-Type:** application/json
@@ -113,7 +113,7 @@ Get the session object with the provided id
 Updates fields on the specified session and returns the updated object
 
 - **URL Params:**
-    - Required: id
+    - Required: id (truncated Id)
 - **Example Data Params:**
 
 ```json
