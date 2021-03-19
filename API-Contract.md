@@ -118,7 +118,7 @@ Updates fields on the specified session and returns the updated object
 
 ```json
 {
-	"isFinished": true,
+  "isFinished": true,
 
   "preferences": {
       "location": "Auckland",
