@@ -19,7 +19,9 @@
     location: String,
     distance: Integer,
     cuisines: [String],
-    price: [Integer]
+    price: [Integer],
+    timer: Number,
+    coordinates: Coordinates
 }
 ```
 
@@ -30,6 +32,15 @@
     name: String
     location: String,
     numberOfVotes: Integer
+}
+```
+
+## Coordinates Model
+
+```
+{
+    lat: Number,
+    lng: Number
 }
 ```
 
@@ -101,6 +112,11 @@ Get the session object with the provided truncated sessionId
             5,
             50
         ],
+        "timer": 600,
+        "coordinates": {
+            "lat": 34.6424325,
+            "lng": 10.2343462,
+        }
     },
     "results": []
 }
@@ -122,7 +138,12 @@ Updates fields on the specified session and returns the updated object
       "location": "Auckland",
       "distance": 10,
       "cuisines": ["Thai", "Japanese", "Chinese"],
-      "price": [5, 50]
+      "price": [5, 50],
+      "timer": 600,
+      "coordinates": {
+          "lat": 34.6424325,
+          "lng": 10.2343462
+      },
   },
 
   "results": [
@@ -182,6 +203,11 @@ Updates fields on the specified session and returns the updated object
             5,
             50
         ],
+        "timer": 600,
+        "coordinates": {
+            "lat": 34.6424325,
+            "lng": 10.2343462
+        }
     },
     "results": [
         {
