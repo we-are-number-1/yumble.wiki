@@ -29,8 +29,6 @@
 {
     name: String
     location: String,
-    cuisines: [String],
-    price: [Integer],
     numberOfVotes: Integer
 }
 ```
@@ -138,15 +136,11 @@ Updates fields on the specified session and returns the updated object
       {
           "name": "Japanese Restaurant",
           "location": "1 Japan Street",
-          "cuisine": ["Japanese"],
-          "price": [40, 50],
           "numberOfVotes": 3
       },
       {
           "name": "Chinese Restaurant",
           "location": "1 China Street",
-          "cuisine": ["Chinese"],
-          "price": [20, 30],
           "numberOfVotes": 7
       }
   ]
@@ -193,38 +187,16 @@ Updates fields on the specified session and returns the updated object
         {
             "name": "Thai Restaurant",
             "location": "1 Thai Street",
-            "cuisine": [
-                "Thai",
-                "Asian Fusion"
-            ],
-            "price": [
-                10,
-                20
-            ],
             "numberOfVotes": 5
         },
         {
             "name": "Japanese Restaurant",
             "location": "1 Japan Street",
-            "cuisine": [
-                "Japanese"
-            ],
-            "price": [
-                40,
-                50
-            ],
             "numberOfVotes": 3
         },
         {
             "name": "Chinese Restaurant",
             "location": "1 China Street",
-            "cuisine": [
-                "Chinese"
-            ],
-            "price": [
-                20,
-                30
-            ],
             "numberOfVotes": 7
         }
     ]
