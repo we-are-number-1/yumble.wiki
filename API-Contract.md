@@ -147,8 +147,6 @@ Updates fields on the specified session and returns the updated object
       {
           "name": "Thai Restaurant",
           "location": "1 Thai Street",
-          "cuisine": ["Thai", "Asian Fusion"],
-          "price": [10, 20],
           "numberOfVotes": 5
       },
       {
