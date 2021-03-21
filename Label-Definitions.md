@@ -19,6 +19,6 @@ Other than these labels there are a few to further distinguish functionality of 
 
 3. For any additional labels please make a feature request for it.
 * Approved labels include:
-
-    * API
-    * webSocket 
+    * API discovery (all work towards API pulling)
+    * API (all work towards Yumble API)
+    * webSocket (all work towards Yumble webSocket)
