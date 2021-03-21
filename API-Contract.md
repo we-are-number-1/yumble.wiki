@@ -19,7 +19,7 @@
     location: String,
     distance: Integer,
     cuisines: [String],
-    price: [Integer],
+    price: Number,
     timer: Number,
     coordinates: Coordinates
 }
@@ -108,10 +108,7 @@ Get the session object with the provided truncated sessionId
             "Japanese",
             "Chinese"
         ],
-        "price": [
-            5,
-            50
-        ],
+        "price": 20,
         "timer": 600,
         "coordinates": {
             "lat": 34.6424325,
@@ -138,7 +135,7 @@ Updates fields on the specified session and returns the updated object
       "location": "Auckland",
       "distance": 10,
       "cuisines": ["Thai", "Japanese", "Chinese"],
-      "price": [5, 50],
+      "price": 20,
       "timer": 600,
       "coordinates": {
           "lat": 34.6424325,
@@ -199,10 +196,7 @@ Updates fields on the specified session and returns the updated object
             "Japanese",
             "Chinese"
         ],
-        "price": [
-            5,
-            50
-        ],
+        "price": 20,
         "timer": 600,
         "coordinates": {
             "lat": 34.6424325,
