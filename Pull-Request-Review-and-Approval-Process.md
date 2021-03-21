@@ -7,7 +7,7 @@ When a number of developers are working on a large code repository, it's importa
 3. The Pull Request must follow the [Pull Request Schema](https://github.com/we-are-number-1/yumble/wiki/Issue-ticket-&-PR-Schema)
 
 # Pull Request Approval Process
-1. Someone other than the author ensures that all Pull Request criteria has been met.
+1. Someone other than the author ensures that all Pull Request criteria has been met, there must be at least 2 approved reviews.
 2. The author and the reviewers must ensure that the code in Pull Request passes all checks for CI.
 3. Leave a comment informing the author whether the criteria has been met.
 4. If it has not been met then proper feedback will be given to the author with either a simple comment or a comment that has been linked to a piece of code the author has written.
