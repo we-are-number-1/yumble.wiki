@@ -2,7 +2,7 @@
 Andrew <br>
 nothing <br>
 Tianren <br> 
-- Project setup: frontend create-react-app and backend nodejs express server with boilderplate code, mongoose, jest unit-testing, 
+- Project setup: frontend create-react-app and backend nodejs express server with boilerplate code, mongoose, jest unit-testing, 
 - Continuous deployment to Heroku, frontend/backend package.json build, start, dev scripts
 - eslint rules
 - Example JEST tests
