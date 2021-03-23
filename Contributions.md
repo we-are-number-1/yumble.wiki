@@ -15,6 +15,7 @@ Tianren <br>
 - Testing Sockets for backend and frontend
 - Repo clean up
 - Wiki updates / package.json updates
+- Pair programming with David Xiao
 
 Daniel <br> 
 models sockets <br> 
