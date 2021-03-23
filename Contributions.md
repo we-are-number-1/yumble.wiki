@@ -14,6 +14,7 @@ Tianren <br>
 - Created SocketContext in frontend
 - Testing Sockets for backend and frontend
 - Repo clean up
+- Wiki updates / package.json updates
 
 Daniel <br> 
 models sockets <br> 
