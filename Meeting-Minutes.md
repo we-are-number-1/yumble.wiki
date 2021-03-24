@@ -178,18 +178,20 @@ Rest of meeting:<br>
 
 Michaels Team:
 Attendance: Everyone
-Primary means of communication - Discord 
+
+* Primary means of communication - Discord 
+
 First Action point:
-Conduct 4 step design sprints (crazy eights etc) individually before the next meeting.
-Before coding:
-Write api contract tests (define exactly what the input/ output is)
-Create mock endpoint(fake data)
-Unit tests.
-Then create full endpoint:
-Unit test (think about edge cases)
-Starting issues or tickets (initial ideas for end points):
-Create/Join room?
-Create/edit preferences?
+* Conduct 4 step design sprints (crazy eights etc) individually before the next meeting.
+* Before coding:
+* Write api contract tests (define exactly what the input/ output is)
+* Create mock endpoint(fake data)
+* Unit tests.
+* Then create full endpoint:
+* Unit test (think about edge cases)
+* Starting issues or tickets (initial ideas for end points):
+* Create/Join room?
+* Create/edit preferences?
 
 TODO:<br> 
 * Talk to david’s team about which endpoints we need (michael)
