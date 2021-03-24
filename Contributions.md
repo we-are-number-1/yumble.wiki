@@ -9,7 +9,7 @@
 - Updated socket comments
 - Updated socket naming conventions
 - Added integration between frontend and backend sockets
-- Pair programming with David
+- Pair programming with David Xiao
 - Add frontend socket tests
 
 **Tianren** <br> 
