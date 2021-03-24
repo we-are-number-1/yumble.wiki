@@ -1,5 +1,5 @@
 ## Team David
-Andrew <br>
+**Andrew** <br>
 - Add start socket to frontend and backend
 - Add next_round socket to frontend and backend
 - Add game_end socket to frontend and backend
@@ -11,7 +11,8 @@ Andrew <br>
 - Added integration between frontend and backend sockets
 - Pair programming with David
 - Add frontend socket tests
-Tianren <br> 
+
+**Tianren** <br> 
 - Project setup: frontend create-react-app and backend nodejs express server with boilerplate code, mongoose, jest unit-testing, 
 - Continuous deployment to Heroku, frontend/backend package.json build, start, dev scripts
 - eslint rules
@@ -27,9 +28,9 @@ Tianren <br>
 - Wiki updates / package.json updates
 - Pair programming with David Xiao
 
-Daniel <br> 
+**Daniel** <br> 
 models sockets <br> 
-David <br> 
+**David** <br> 
 - xiao d
 - Co-ordinated the team and liased with other teams to ensure streamlined development 
 - Create socket listeners and emitters 
@@ -37,4 +38,4 @@ David <br>
 - Created tests and mocks for corresponding backend components  
 
 
-Prahb <br> 
+**Prahb** <br> 
