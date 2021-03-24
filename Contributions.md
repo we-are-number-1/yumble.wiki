@@ -20,4 +20,10 @@ Tianren <br>
 Daniel <br> 
 models sockets <br> 
 David <br> 
+- Co-ordinated the team and liased with other teams to ensure streamlined development 
+- Create socket listeners and emitters 
+- socket integration between frontend and backend
+- Created tests and mocks for corresponding backend components  
+
+
 Prahb <br> 
