@@ -106,7 +106,6 @@ Shareable link <br>
 Chats/Group <br>
 Profiles - maybe, not needed for the moment, but that is the only negative <br>
 
-
 ### Meeting 11:59 am 08/03/2021 <br>
 
 Go through Leader Miro <br>
@@ -116,4 +115,90 @@ Do MoodBoarding <br>
 Go off and do 4 step sketch individually <br>
 Next meeting 8pm 08/03/2021 <br>
 
+## Team Michael Meeting Minutes:
+### Meeting 8pm 24/03/2021
+Michaels Team:
+Attendance: Everyone
 
+Discussion: 
+
+Project Cleanup:
+Michael (wiki migration)
+
+Ensure all functionality is working for:
+Patch session (Sassindu & Blake)
+Get session (Cecilia)
+Post session (Yuxin)
+Sassindu & Blake(Patch session)
+
+### Meeting 8pm 17/03/2021 <br>
+
+Michaels Team:
+Attendance: Everyone
+
+Discussion:
+
+Create Room End point needs to be updated so that it creates the session code and ID and because there is no payload it will be a GET request.
+Make sure your code passes the lint before pushing.
+Everyone needs to read project requirements on discord.
+
+TODO:
+Implement your allocated endpoints and make a pull request. Then assign two members of the team to review your code.
+Create Session (blake)
+Join Room (Michael)
+Create Preferences (Sasindu)
+Create Results (Cecillia and lili)
+Get Results (Cecillia and lili)
+
+Look to join these endpoints into one single one, once they are all implemented. 
+
+### Meeting 08:00pm 11/03/2021 <br>
+
+Michaels Team:
+Attendance: Everyone (Blake Hattingh has joined the team and swapped with David Huang)
+
+Discussed each of our designs, and decided which features we liked:
+Radius slider
+Animated lobby icons 
+No need for user accounts 
+Chat feature to be considered
+
+Rest of meeting:
+Session data will be stored in MongoDB
+Everyone needs to read Code of Conduct and the How To Contribute
+End points and allocations: everyone needs to finish their api contract by the next meeting
+Create Session (blake)
+Join Room (Michael)
+Create Preferences (Sasindu)
+Create Results (Cecillia and lili)
+Get Results (Cecillia and lili)
+General Notes:
+We need to improve our communication with David’s team as our work directly affects theirs and Vice Versa. This will mainly be done via comms between michael and david however it will be wise to read davids groups recent chats if you ever need an update.
+
+### Meeting 08:00pm 08/03/2021 <br>
+
+Michaels Team:
+Attendance: Everyone
+Primary means of communication - Discord 
+First Action point:
+Conduct 4 step design sprints (crazy eights etc) individually before the next meeting.
+Before coding:
+Write api contract tests (define exactly what the input/ output is)
+Create mock endpoint(fake data)
+Unit tests.
+Then create full endpoint:
+Unit test (think about edge cases)
+Starting issues or tickets (initial ideas for end points):
+Create/Join room?
+Create/edit preferences?
+
+TODO: 
+Talk to david’s team about which endpoints we need (michael)
+Every socket is backed up
+Initial creation of the system POST request
+API needs to interface with the data, functionality 
+What resources do we need(as a team) to complete our mission: 
+Web socket reading
+Done:
+Is everyone good with git?
+Everyone know how tickets work?
