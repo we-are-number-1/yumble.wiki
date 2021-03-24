@@ -39,3 +39,39 @@ models sockets <br>
 
 
 **Prahb** <br> 
+
+## Team Michael
+**Blake** <br>
+* Implemented and create api endpoint/contract for Get session
+* Created unit test for get session and did error handling
+* Created bug report schema for wiki
+* recorded meeting minutes
+
+**Sassindu** <br>
+* Implemented and create api endpoint/contract for post preferences
+* Created unit test for post preferences and did error handling
+* Pull review and approval process
+* Helped with merge of all api into /sessions and resulting contract
+
+**Yuxin** <br>
+* Implemented and create api endpoint/contract for Get results
+* Created unit test for Get results and did error handling
+
+**Cecilia** <br>
+* Implemented and create api endpoint/contract for post results
+* Created unit test for post results and did error handling
+
+**Michael** <br>
+* Co-ordinated the team and liased with other teams to ensure streamlined development 
+* Merged all endpoints into one major /sessions with get, post and patch sessions
+* Created api contract for major /sessions endpoint from others
+
+* Added API contract templates to the wiki
+* added Issue review and Approval Process to wiki
+* added issue ticket schema to wiki
+* added label definitions to wiki
+* added meeting minutes and contributions to the wiki 
+* updated how to contribute 
+
+
+
