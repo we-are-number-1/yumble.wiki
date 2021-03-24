@@ -27,9 +27,14 @@ All Listeners will have corresponding emitters on frontend/backend either as a f
 `'join_room'` <br>
 - When a user joins a room the server must check if the room code is valid and also not full, then all other users are notified of a new joiner and the new joiner is sent the list of restaurants <br>
 
-l`'leave_room
- <br>'`
+`'leave_room'` <br>
+- When a user manually leaves the room, it should do similar things to disconnect^
 
+`'set_restaurants'` <br>
+- When a host decides on preferences and the list of restaurants are loaded, it is saved in the server
 
+`'start'` <br>
+- When a host press starts, this starts the game cycle in the backend
 
-dafs
+`'vote'` <br>
+- When players vote the votes are sent though this socket and recorded in the backend
