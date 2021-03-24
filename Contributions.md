@@ -22,7 +22,12 @@
 - Repo clean up and bug fixing.
 
 **Daniel** <br> 
-models sockets <br> 
+- Worked on creation of setPreferences socket on frontend and backend
+- Created startCountdown method used in Game model
+- Created frontend socket relating to countdown event
+- Socket testing
+- Repo cleanup and ensuring conventions followed
+
 **David** <br> 
 - xiao d
 - Co-ordinated the team and liased with other teams to ensure streamlined development 
