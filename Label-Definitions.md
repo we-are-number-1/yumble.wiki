@@ -22,3 +22,4 @@ Other than these labels there are a few to further distinguish functionality of 
     * API discovery (all work towards API pulling)
     * API (all work towards Yumble API)
     * webSocket (all work towards Yumble webSocket)
+    * Future work (work for the next group to improve / what we haven't finished in time)
