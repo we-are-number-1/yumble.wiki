@@ -56,10 +56,12 @@ models sockets <br>
 **Yuxin** <br>
 * Implemented and create api endpoint/contract for Get results
 * Created unit test for Get results and did error handling
+* Pull review and approval process
 
 **Cecilia** <br>
 * Implemented and create api endpoint/contract for post results
 * Created unit test for post results and did error handling
+* Pull review and approval process
 
 **Michael** <br>
 * Co-ordinated the team and liased with other teams to ensure streamlined development 
