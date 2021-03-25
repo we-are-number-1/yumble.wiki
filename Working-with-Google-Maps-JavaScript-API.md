@@ -1,0 +1,34 @@
+# API Key Tutorial
+Yumble makes use of the **Google Maps JavaScript API** for location queries and `npm` packages that allow us to write code in **React** components rather than in script tags in **HTML**.
+
+The API key should be located in `index.html` as a script tag:
+
+`<script async src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places></script>`
+
+## Acquiring an API Key
+A quick and easy YouTube tutorial to acquire an API key can be found [here](https://www.youtube.com/watch?v=O5cUoVpVUjU)
+
+## Adding APIs
+Once the API key has been acquired, you will want to go into your **Google Cloud Platform console -> Library** and add the following APIs:
+* Places API
+* Maps JavaScript API
+* Geocoding API
+
+## Configuring the API key 
+To allow your API key to only be used for these APIs you must go into your **Google Cloud Platform Console -> Credentials** then you can restrict your key with the options found under API restrictions.
+
+## Important notes: 
+* Yumble will not be able to do perform any location searching without having a readily available API Key and the APIs mentioned earlier enabled
+* Official documentation on the API library can be found [here](https://developers.google.com/maps/documentation/javascript/places)
+* As mentioned in the video, you will want to keep your API call testing to a minimum as you approach a certain threshold you will be charged (use [Postman](https://www.postman.com/) to directly call the API)
+
+## Appendix
+### Resources used:
+* [How to get Google API Key](https://www.youtube.com/watch?v=O5cUoVpVUjU)
+* [Google Autocomplete in React](https://www.youtube.com/watch?v=uJYqQdnw8LE&t=306s)
+
+
+
+
+
+
