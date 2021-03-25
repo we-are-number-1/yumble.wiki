@@ -72,12 +72,12 @@ Implemented API endpoints, worked on testing, improved error handling</td></tr>
 <tr><td>
 Yuxin
 </td><td>
-Implemented API endpoints
+Implemented API endpoints, worked on testing
 </td></tr>
 <tr><td>
 Cecilia
 </td><td>
-Implemented API endpoints
+Implemented API endpoints, worked on testing
 </td></tr>
 <tr><td>
 Michael
