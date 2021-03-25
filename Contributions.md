@@ -92,22 +92,22 @@ API team lead, coordinated with other leaders, implemented API endpoints, enforc
 <tr><td>
 Nate
 </td><td>
-TODO
+API pulling team lead, coordinated with other leaders, worked on documentation, helped here and there
 </td></tr>
 <tr><td>
-Nate
+Aniket
 </td><td>
-TODO
+Data pulling from the Foursquare API along with integrating Axios, coordinated with frontend to ensure parsed data compatibility
 </td></tr>
 <tr><td>
-Michael
+Ben
 </td><td>
-TODO
+Data pulling from Google Places API, search bar suggestion integration, consistent backend work
 </td></tr>
 <tr><td>
-David
+Pranay
 </td><td>
-TODO
+Integrating the Google Maps window for the cards, consistent backend work
 </td></tr>
 </td></tr>
 </table>
