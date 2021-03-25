@@ -1,3 +1,6 @@
+### Table of contributors: 
+These are the contributors from Group 1 (we are number 1) who worked on the initial MVP of yumble
+
 | Name               | UPI     | Github Username    |
 |--------------------|---------|--------------------|
 | Alexander Verkerk  | aver551 | Alxjlv             |
@@ -19,3 +22,6 @@
 | Tianren Shen       | tshe695 | Tianrens           |
 | Wong Chong         | wcho400 | OverCry            |
 | Yuxin Chen         | yche864 | lilichenyuxin      |
+
+### Team Hierarchy
+<br> ![Team_Hierarchy](https://user-images.githubusercontent.com/49140391/112416329-579f6800-8d8a-11eb-8c5d-455f3e590294.png)
