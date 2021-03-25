@@ -203,3 +203,43 @@ TODO:<br>
 Done: <br>
 * Is everyone good with git?
 * Everyone know how tickets work?
+
+## Team Nate Meeting Minutes:
+
+### Meeting 06:00pm 20/03/2021 <br>
+
+All members present <br>
+
+Meeting with some members of frontend team to clear issues <br>
+Wrapping up bugs and such <br>
+
+### Meeting 03:00pm 15/03/2021 <br>
+
+All members present <br>
+
+Retrieve Name, Type, Rating, Price, LAT and LONG from Google places <br>
+Menu will be grabbed from Foursquare API <br>
+LL from Google will be used for the map and searching in FourSquare <br>
+* Finding the place photos from the ID string - Nate
+* Foursquare + Axios - Aniket
+* Google Maps - Pranay
+* Nearby Places - Ben
+
+### Meeting 03:00pm 12/03/2021 <br>
+
+All members present <br>
+
+Choosing which APIs to pull from, decided on a hybrid mix of Google places and Foursquare <br>
+Foursquare API has call limits but should be fine <br>
+Use Postman for API testing <br>
+Discussed the details we would like to pull <br>
+Created a subteam under Group 1 on Github <br>
+
+### Meeting 08:00pm 7/03/2021 <br>
+
+All members present <br>
+
+Group Miro board <br>
+Ideation and discussions on features and designs <br>
+Compared separate designs and combined what we liked from each <br>
+
