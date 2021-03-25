@@ -15,7 +15,7 @@
 | Nathaniel Bedggood | nbed807 | nbed807            |
 | Prabhnandan Singh  |         | prabhnandan        |
 | Pranay Jhaveri     | pjha607 | PJhaveri02         |
-| Sasindu Jayasinghe | sjay878 | jaysce             |
+| Sasindu Jayasinghe | sjay878 | Jaysce             |
 | Tianren Shen       | tshe695 | Tianrens           |
 | Wong Chong         | wcho400 | OverCry            |
 | Yuxin Chen         | yche864 | lilichenyuxin      |
