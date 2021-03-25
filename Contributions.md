@@ -68,7 +68,7 @@ Implemented API endpoints, worked on testing, filled out documentation, aided in
 <tr><td>
 Sasindu
 </td><td>
-Implemented API endpoints, worked on testing, improved error handling</td></tr>
+Implemented API endpoints, worked on testing, improved error handling, created API contract</td></tr>
 <tr><td>
 Yuxin
 </td><td>
