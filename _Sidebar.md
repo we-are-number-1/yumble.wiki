@@ -29,6 +29,7 @@
  1. [API Contracts](https://github.com/we-are-number-1/yumble/wiki/API-Contract)
  1. [API template](https://github.com/we-are-number-1/yumble/wiki/API-Contract-template)
  1. [Socket Architecture](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture)
+ 1. [Working with Google Maps JavaScript API](https://github.com/we-are-number-1/yumble/wiki/Working-with-Google-Maps-JavaScript-API)
 
 ### Group documentation
 
