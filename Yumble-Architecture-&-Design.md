@@ -11,4 +11,5 @@
 * [Socket Architecture](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture)
 * [API Architecture](https://github.com/we-are-number-1/yumble/wiki/API-Contract)
 
-### For an in-depth view into the design creation process refer to this [design sprint](https://github.com/we-are-number-1/yumble/wiki/Design-Sprint-and-prototype-for-Yumble)
+### For an in-depth view into the design creation process refer to this:
+* [design sprint](https://github.com/we-are-number-1/yumble/wiki/Design-Sprint-and-prototype-for-Yumble)
