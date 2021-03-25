@@ -1,6 +1,6 @@
 ## Contributing pages
- 1. [Yumble Code of Conduct](https://github.com/we-are-number-1/yumble/CODE_OF_CONDUCT)
- 1. [Yumble Contribution Guide](https://github.com/we-are-number-1/yumble/CONTRIBUTING)
+ 1. [Yumble Code of Conduct](https://github.com/we-are-number-1/yumble/CODE_OF_CONDUCT.md)
+ 1. [Yumble Contribution Guide](https://github.com/we-are-number-1/yumble/CONTRIBUTING.md)
  1. [Project Contributors](https://github.com/we-are-number-1/yumble/wiki/Contributors)
  1. [Table of Contributions](https://github.com/we-are-number-1/yumble/wiki/Contributions)
  1. [Meeting Minutes](https://github.com/we-are-number-1/yumble/wiki/Meeting-Minutes)
