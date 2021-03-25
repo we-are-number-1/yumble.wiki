@@ -36,3 +36,5 @@ An in depth look into the design sprint can be seen on this [miro board](https:/
 * Prototyping
 
 ### Initial wireframe of Yumble can be found [here](https://www.figma.com/file/ZyBxPw8FAHPGRJV02ZhzuA/Untitled?node-id=0%3A1)
+
+#### Note: Initial list of tasks created from this can be found by searching issues with the "initial setup" label.
