@@ -4,8 +4,7 @@
 
 ## Database - MongoDB
 * How do I use [MongoDB?](https://github.com/we-are-number-1/yumble/wiki/MongoDB-Tutorial)
-
-
+_Note: The MongoDB session will expire after 1 week after created, developer can change the timer from /backend/routes/config.js_
 
 ## Detailed views
 * [Socket Architecture](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture)
