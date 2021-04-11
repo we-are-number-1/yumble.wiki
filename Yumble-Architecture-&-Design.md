@@ -5,7 +5,9 @@
 ## Database - MongoDB
 * How do I use [MongoDB?](https://github.com/we-are-number-1/yumble/wiki/MongoDB-Tutorial)
 
-_Note: The MongoDB session will expire after 1 week after created, developer can change the timer from /backend/routes/config.js_
+### VERY IMPORTANT NOTES
+* The MongoDB `Session` document will expire after 1 week after it has been created, developer can change the expiry from `.env`'s `SESSION_EXPIRY`.
+* Every-time you restart the app, you can redefine the expiry for `Session` documents via `.env`'s `SESSION_EXPIRY`. Therefore, **PLEASE** change the `ATLAS_URI` to `testDatabase` or something similar, as you do not want to be working with the production database when testing. This is because MongoDB synchronously creates/drops indexes, which will block all other operations on the database.
 
 ## Detailed views
 * [Socket Architecture](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture)
