@@ -14,4 +14,4 @@
 	1. Connect your application
 	1. Change the `user:` and the `<password>` to match your User you just created
 1. Copy the connection URI into `.env` with `ATLAS_URI=<connection string>`
-1. Make sure to add the appropriate SESSION_EXPIRY in `.env`, see https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#database---mongodb
+1. Make sure to add the appropriate `SESSION_EXPIRY` in `.env`, see https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#database---mongodb
