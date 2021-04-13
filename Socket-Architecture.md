@@ -38,3 +38,6 @@ All Listeners will have corresponding emitters on frontend/backend either as a f
 
 `'vote'` <br>
 - When players vote the votes are sent though this socket and recorded in the backend
+
+`'host_room'` <br>
+- When a host creates a room, should be called to associate the host socket with the room
