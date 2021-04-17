@@ -146,7 +146,7 @@ Updates fields on the specified session and returns the updated object
       },
   },
 
-       results: [
+   results: [
         {
           name: 'Thai Restaurant',
           location: '1 Thai Street',
@@ -183,7 +183,7 @@ Updates fields on the specified session and returns the updated object
           rating: 4.3,
           images: '',
         },
-      ]
+      ],
 }
 ```
 
@@ -225,7 +225,7 @@ Updates fields on the specified session and returns the updated object
             "lng": 10.2343462
         }
     },
-         results: [
+    results: [
         {
           name: 'Thai Restaurant',
           location: '1 Thai Street',
@@ -262,6 +262,6 @@ Updates fields on the specified session and returns the updated object
           rating: 4.3,
           images: '',
         },
-      ]
+      ],
 }
 ```
