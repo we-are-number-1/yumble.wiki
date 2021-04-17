@@ -23,6 +23,8 @@ To allow your API key to only be used for these APIs you must go into your **Goo
 * Yumble will not be able to do perform any location searching without having a readily available API Key and the APIs mentioned earlier enabled
 * Official documentation on the API library can be found [here](https://developers.google.com/maps/documentation/javascript/places)
 * As mentioned in the video, you will want to keep your API call testing to a minimum as you approach a certain threshold you will be charged (use [Postman](https://www.postman.com/) to directly call the API)
+* To run the application locally you must have an environment variable file called ".env" in the root of the backend folder with the following inside:
+```GOOGLE_API_KEY=YOUR_API_KEY_HERE```
 
 ## Appendix
 ### Resources used:
