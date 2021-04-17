@@ -1,9 +1,11 @@
 # API Key Tutorial
 Yumble makes use of the **Google Maps JavaScript API** for location queries and `npm` packages that allow us to write code in **React** components rather than in script tags in **HTML**.
 
-The API key should be located in `index.html` as a script tag:
+~~The API key should be located in `index.html` as a script tag:~~ deprecated
 
-`<script async src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places></script>`
+~~`<script async src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places></script>`~~ deprecated
+
+As of 11th April 2021 the Google Maps API key is extracted out from index.html and now the application will query the server for it. This removes a security threat by hiding the API key from the public.
 
 ## Acquiring an API Key
 A quick and easy YouTube tutorial to acquire an API key can be found [here](https://www.youtube.com/watch?v=O5cUoVpVUjU)
