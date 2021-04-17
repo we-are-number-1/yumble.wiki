@@ -18,7 +18,6 @@
 {
     location: String,
     distance: Integer,
-    cuisines: [String],
     price: Number,
     timer: Number,
     coordinates: Coordinates
@@ -29,9 +28,13 @@
 
 ```
 {
-    name: String
+    name: String,
     location: String,
-    numberOfVotes: Integer
+    numberOfVotes: Number,
+    coordinates: Coordinates
+    price: Number,
+    rating: Number,
+    images: String
 }
 ```
 
@@ -143,23 +146,44 @@ Updates fields on the specified session and returns the updated object
       },
   },
 
-  "results": [
-      {
-          "name": "Thai Restaurant",
-          "location": "1 Thai Street",
-          "numberOfVotes": 5
-      },
-      {
-          "name": "Japanese Restaurant",
-          "location": "1 Japan Street",
-          "numberOfVotes": 3
-      },
-      {
-          "name": "Chinese Restaurant",
-          "location": "1 China Street",
-          "numberOfVotes": 7
-      }
-  ]
+       results: [
+        {
+          name: 'Thai Restaurant',
+          location: '1 Thai Street',
+          numberOfVotes: 5,
+          coords: {
+            lat: 34.6424325,
+            lng: 10.2343462,
+          },
+          price: '$$',
+          rating: 3.5,
+          images: '',
+        },
+        {
+          name: 'Japanese Restaurant',
+          location: '1 Japan Street',
+          numberOfVotes: 3,
+          coords: {
+            lat: 34.123456,
+            lng: 10.789101,
+          },
+          price: '$$',
+          rating: 3.5,
+          images: '',
+        },
+        {
+          name: 'Chinese Restaurant',
+          location: '1 China Street',
+          numberOfVotes: 7,
+          coords: {
+            lat: 34.6424325,
+            lng: 10.2343462,
+          },
+          price: '$$$$',
+          rating: 4.3,
+          images: '',
+        },
+      ]
 }
 ```
 
@@ -201,22 +225,43 @@ Updates fields on the specified session and returns the updated object
             "lng": 10.2343462
         }
     },
-    "results": [
+         results: [
         {
-            "name": "Thai Restaurant",
-            "location": "1 Thai Street",
-            "numberOfVotes": 5
+          name: 'Thai Restaurant',
+          location: '1 Thai Street',
+          numberOfVotes: 5,
+          coords: {
+            lat: 34.6424325,
+            lng: 10.2343462,
+          },
+          price: '$$',
+          rating: 3.5,
+          images: '',
         },
         {
-            "name": "Japanese Restaurant",
-            "location": "1 Japan Street",
-            "numberOfVotes": 3
+          name: 'Japanese Restaurant',
+          location: '1 Japan Street',
+          numberOfVotes: 3,
+          coords: {
+            lat: 34.123456,
+            lng: 10.789101,
+          },
+          price: '$$',
+          rating: 3.5,
+          images: '',
         },
         {
-            "name": "Chinese Restaurant",
-            "location": "1 China Street",
-            "numberOfVotes": 7
-        }
-    ]
+          name: 'Chinese Restaurant',
+          location: '1 China Street',
+          numberOfVotes: 7,
+          coords: {
+            lat: 34.6424325,
+            lng: 10.2343462,
+          },
+          price: '$$$$',
+          rating: 4.3,
+          images: '',
+        },
+      ]
 }
 ```
