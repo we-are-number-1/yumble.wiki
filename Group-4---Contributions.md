@@ -38,7 +38,7 @@ Click one of the names below to quickly go to that Team Member:
 ***
 ### Jennifer Lowe
 * WITH SKY!! Set an expiry on Session MongoDB documents, so that we avoid running out of session ids. The motivation: we now persist session data for one week, so we want to be careful about running out of session ids. We now create an TTL index key in the MongoDB as well (this is auto-generated upon app restart as well).
-    * [MongoDB expiry wiki documentation](https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#very-important-notes), including how to include the environment variable in the `.env` file and expiry setting notes.
+    * [MongoDB expiry wiki documentation](https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#very-important-notes)
 * Refactored MongoDB configuration out of the main `index.js`
 
 ***
