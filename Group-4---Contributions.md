@@ -63,6 +63,7 @@ Click one of the names below to quickly go to that Team Member:
 ### Justin Teo
 * Added new feature where past players can enter their old lobby code to view results of the game they played, in case they forgot which restaurant won or need to check for runner up restaurants. Done with Jaime.
 * Extracted out the publically viewable Google API key from index.html security threat. Frontend now calls a backend endpoint to retrieve the key, this way it is hidden from view to the public on GitHub.
+* Updated Readme, env.example and Wiki to reflect this change.
 * Restyled the results page with user experience in mind.
 ***
 ### Arjun Thakur
