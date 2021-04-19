@@ -75,6 +75,8 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Seif Younes
+* Added `.env.example` file for backend, along with comments to describe the purpose of each environment variable
+* Helped in planning work and reviewing PRs for max price filter, and handling of edge case where no restaurants are picked
 
 ***
 
