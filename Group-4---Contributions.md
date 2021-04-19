@@ -53,7 +53,10 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Sreeniketh Raghavan
-
+* Changed the styling and aesthetic of the preferences page to match the new theme
+* Worked on the lobby page restyling with Reeve
+* Fixed the low-res background image bug
+* Changed the Go button styling on the Join page and the Close button text for all pages
 ***
 ### Justin Teo
 
