@@ -37,3 +37,4 @@
  1. [Table of Contributions](https://github.com/we-are-number-1/yumble/wiki/Contributions)
  1. [Meeting Minutes](https://github.com/we-are-number-1/yumble/wiki/Meeting-Minutes)
  1. [Mistakes made](https://github.com/we-are-number-1/yumble/wiki/Mistakes)
+ 1. [Group 4 Contributions](https://github.com/we-are-number-1/yumble/wiki/Group-4---Contributions)
