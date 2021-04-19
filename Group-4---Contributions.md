@@ -65,7 +65,8 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Alan Thomas
-
+* Fixed bug related to countdown/timer
+* Added functionality to allow swiping of the cards like tinder.
 ***
 ### Zheyuan Xiao
 
