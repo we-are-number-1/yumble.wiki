@@ -35,6 +35,8 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Xiaobin Lin
+* Fix broken CD pipeline by resolving broken dependencies
+* Provide feedback to the user when they have voted by creating a responsive ribbon overlay
 
 ***
 ### Jennifer Lowe
