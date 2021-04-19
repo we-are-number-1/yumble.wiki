@@ -1,0 +1,75 @@
+This page contains a list of contributions by each Team Member.
+
+Click one of the names below to quickly go to that Team Member:
+
+[Whole Team](#Whole-Team) &nbsp;&nbsp;&nbsp;&nbsp; [Leon Chin](#leon-chin) &nbsp;&nbsp;&nbsp;&nbsp; [Reeve D'Cunha](#reeve-dcunha) &nbsp;&nbsp;&nbsp;&nbsp; [Jiawei Ge](#jiawei-ge) &nbsp;&nbsp;&nbsp;&nbsp;[Tom Guernier](#tom-guernier) &nbsp;&nbsp;&nbsp;&nbsp;[Daniel Hor](#daniel-hor) &nbsp;&nbsp;&nbsp;&nbsp; [Maric Kim](#maric-kim)  
+[Xiaobin Lin](#xiaobin-lin) &nbsp;&nbsp;&nbsp;&nbsp; [Jennifer Lowe](#jennifer-lowe) &nbsp;&nbsp;&nbsp;&nbsp; [Jaimee McLaughlan](#jaimee-mclaughlan) &nbsp;&nbsp;&nbsp;&nbsp; [Sky Nguyen](#sky-nguyen) &nbsp;&nbsp;&nbsp;&nbsp; [Siyu Qian](#siyu-qian) &nbsp;&nbsp;&nbsp;&nbsp;  
+[Sreeniketh Raghavan](#sreeniketh-raghavan) &nbsp;&nbsp;&nbsp;&nbsp; [Justin Teo](#justin-teo) &nbsp;&nbsp;&nbsp;&nbsp; [Arjun Thakur](#arjun-thakur) &nbsp;&nbsp;&nbsp;&nbsp; [Anmol Thapar](#anmol-thapar) &nbsp;&nbsp;&nbsp;&nbsp; [Alan Thomas](#alan-thomas)  
+[Zheyuan Xiao](#zheyuan-xiao) &nbsp;&nbsp;&nbsp;&nbsp; [Seif Younes](#seif-younes)
+
+
+***
+### Whole Team
+* PR review
+* Documentation
+* Issue approvals & creation of issues
+
+***
+### Leon Chin
+
+***
+### Reeve D'Cunha
+
+***
+### Jiawei Ge
+
+***
+### Tom Guernier
+
+***
+### Daniel Hor
+
+***
+### Maric Kim
+
+***
+### Xiaobin Lin
+
+***
+### Jennifer Lowe
+
+***
+### Jaimee McLaughlan
+
+***
+### Sky Nguyen
+
+***
+### Siyu Qian
+
+***
+### Sreeniketh Raghavan
+
+***
+### Justin Teo
+
+***
+### Arjun Thakur
+
+***
+### Anmol Thapar
+
+***
+### Alan Thomas
+
+***
+### Zheyuan Xiao
+
+***
+### Seif Younes
+
+***
+
+
+
+
