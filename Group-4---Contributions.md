@@ -18,6 +18,7 @@ Click one of the names below to quickly go to that Team Member:
 ### Leon Chin
 * Fixed a bug to do with sessions being persisted in server memory even after the game has ended. The fix prevents the server from running out of memory from prolonged uptime
     * Added [documentation](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture) about the new event handler `host_room` that was created as part of the bug-fix
+* Fixed bug dealing with initial countdown reaching -1
 ***
 ### Reeve D'Cunha
 * Subteam co-ordinator
