@@ -20,6 +20,16 @@ Click one of the names below to quickly go to that Team Member:
     * Added [documentation](https://github.com/we-are-number-1/yumble/wiki/Socket-Architecture) about the new event handler `host_room` that was created as part of the bug-fix
 ***
 ### Reeve D'Cunha
+* Subteam co-ordinator
+* Implemented UI responsiveness throughout the app
+* Added UI improvements (dark theme, cohesiveness etc)
+* Added logic for the app to choose a random restaurant if there are multiple top choices
+* Various frontend refactoring and code cleanup
+* Pair-Programmed with sub-teammates to help them out with their tasks
+* Helped fix snapshot and jest issues
+* Helped maintain the Issue Tracker and documented issues with enough information for other members to complete with ease
+* Helped review PRs 
+* Helped organise the team as a whole to make sure everything was well co-ordinated and everyone was on track at all times
 
 ***
 ### Jiawei Ge
