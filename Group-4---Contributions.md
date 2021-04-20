@@ -44,7 +44,13 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Daniel Hor
-
+* Bug hunting
+* Implemented UI responsiveness throughout the app 
+    * results page, google map, result graph
+* Implemented UI redesign (dark theme, mobile responsiveness, standardised component set)
+    * results page, popups, graphs, and map
+* Added logic to inform user in the case that no results are found in a search.
+* Commenting of Frontend components and pages
 ***
 ### Maric Kim
 * Helped planning for the implementation of the max price filter 
