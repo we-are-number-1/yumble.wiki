@@ -23,7 +23,7 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Jiawei Ge
-* Fix the timer bug.[Guests' timer is different with Host's timer]
+* Fix the timer bug. [Guests' timer is different with Host's timer]
 * Fix the no result bug. [Error is thrown when no restaurant is liked]
 ***
 ### Tom Guernier
