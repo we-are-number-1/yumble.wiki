@@ -36,6 +36,7 @@ Click one of the names below to quickly go to that Team Member:
 * Fix the timer bug. [Guests' timer is different with Host's timer]
 * Fix the no result bug. [Error is thrown when no restaurant is liked]
 * Help fix test errors.
+* Minor code tidy up and refactor.
 ***
 ### Tom Guernier
 * Fully implemented results page, adding the map, photo, rating and price (#267)
