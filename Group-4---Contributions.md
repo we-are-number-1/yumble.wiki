@@ -27,6 +27,10 @@ Click one of the names below to quickly go to that Team Member:
 * Fix the no result bug. [Error is thrown when no restaurant is liked]
 ***
 ### Tom Guernier
+* Fully implemented results page, adding the map, photo, rating and price (#267)
+    * Updated restaurant schema 
+    * Updated [API Contract wiki page](https://github.com/we-are-number-1/yumble/wiki/API-Contract) 
+* Code cleanup, including removing unused code related to the unimplemented cuisine field (#290)
 
 ***
 ### Daniel Hor
