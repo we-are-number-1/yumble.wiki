@@ -105,6 +105,7 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Anmol Thapar
+* Added mobile responsiveness to the landing page
 
 ***
 ### Alan Thomas
