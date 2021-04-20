@@ -70,16 +70,17 @@ Click one of the names below to quickly go to that Team Member:
     * [MongoDB expiry wiki documentation](https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#very-important-notes)
 * Refactored MongoDB configuration out of the main backend `index.js`
 * Helped fix frontend snapshot tests
-* Added integration tests for the backend sockets.
+* Added/fleshed out the integration tests for the backend sockets.
 
 ***
 ### Jaimee McLaughlan
 * Done with Justin. Added a new feature where past players can enter their old lobby code to view results of the game they played, in case they forgot which restaurant won or need to check for runner up restaurants. Also ensures complete games can not be replayed.
+
 ***
 ### Sky Nguyen
 * Done with Jennifer. Set an expiry on Session MongoDB documents (one week), so that we avoid running out of session ids. The motivation: we now persist session data, so we want to be careful about running out of session ids. We created a TTL index key in the database (this is auto-generated upon app restart).
     * [MongoDB expiry wiki documentation](https://github.com/we-are-number-1/yumble/wiki/Yumble-Architecture-&-Design#very-important-notes)
-* Added integration tests for the backend sockets.
+* Added/fleshed out the integration tests for the backend sockets.
 
 ***
 ### Siyu Qian
