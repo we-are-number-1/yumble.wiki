@@ -33,6 +33,8 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Maric Kim
+* Helped planning for the implementation of the max price filter 
+* Added Restart button to the results page
 
 ***
 ### Xiaobin Lin
