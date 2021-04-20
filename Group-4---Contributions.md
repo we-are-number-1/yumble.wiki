@@ -69,7 +69,7 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Siyu Qian
-* Implemented the Google Map API with Price Filter
+* Integrated the Google Place API with Price Filter
 * Minor code tidy up & Refactor
 
 ***
