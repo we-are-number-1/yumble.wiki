@@ -63,7 +63,7 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Jaimee McLaughlan
-
+* Done with Justin. Added a new feature where past players can enter their old lobby code to view results of the game they played, in case they forgot which restaurant won or need to check for runner up restaurants. Also ensures complete games can not be replayed.
 ***
 ### Sky Nguyen
 
