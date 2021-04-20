@@ -74,6 +74,7 @@ Click one of the names below to quickly go to that Team Member:
 * Restyled the results page with user experience in mind.
 ***
 ### Arjun Thakur
+* Resized Lobby Page
 
 ***
 ### Anmol Thapar
