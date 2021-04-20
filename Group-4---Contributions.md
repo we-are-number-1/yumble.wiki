@@ -105,7 +105,9 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Anmol Thapar
-* Added mobile responsiveness to the landing page
+* Added mobile responsiveness to the landing page and lobby join 
+* add bootstrap and UI changes to landing page and lobby join 
+* help button and dialogue redo ui
 
 ***
 ### Alan Thomas
